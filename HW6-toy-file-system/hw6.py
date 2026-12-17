@@ -884,3 +884,14 @@ class ToyFS:
         self.disk[
             entry_offset:entry_offset + DIRECTORY_ENTRY_SIZE
         ] = b"\x00" * DIRECTORY_ENTRY_SIZE
+
+    def main():
+
+        fs = ToyFS()
+
+        print("Toy filesystem initialized.")
+        print(fs.fsstat())
+
+
+    if __name__ == "__main__":
+        main()
